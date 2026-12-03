@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-03",
+  "places": [
+    {
+      "id": "otsuki_wild_fungi_lab_20261019",
+      "name": "大月市・ナラタケ等3種の検査【市域】",
+      "pref": "山梨県 大月市",
+      "lat": 35.610474,
+      "lng": 138.940041,
+      "status": "blue",
+      "statusLabel": "検査記録のみ／採取権未確認",
+      "precision": "大月市役所の代表点。採取木・林・発生地点ではない。",
+      "score": 40,
+      "fungi": [
+        "ナラタケ",
+        "ヌメリスギタケモドキ",
+        "コガネタケ"
+      ],
+      "tags": [
+        "mountain",
+        "occurrence"
+      ],
+      "months": [
+        10
+      ],
+      "fee": "採取券・料金・一般許可の制度は未確認。",
+      "legal": "検査対象市域における採取権・区域・量・同行条件は未確認。県の2026-11-12更新表の野生きのこ出荷制限3市町村に大月市は含まれないが、個別の採取・摂取の安全性は保証されない。",
+      "note": "県第4回の2026-10-19検査結果判明：セシウム合計はナラタケ不検出（9.5 Bq/kg未満）、ヌメリスギタケモドキ・コガネタケ各不検出（8.9 Bq/kg未満）。採取日は非公表、10月は結果判明月のみ。植生・標高・発生木・標本番号・遺伝子同定は未確認。食用の個体同定には用いない。",
+      "record_dates": [
+        "2026-10-19"
+      ],
+      "record_date_basis": "検査結果判明日。採取日不明。県ページ更新2026-11-12、確認2026-12-03。",
+      "coordinate_role": "city_office_representative_not_sampling_site",
+      "record_kind": "行政検査",
+      "habitat": {
+        "altitude_m": null,
+        "vegetation": null
+      },
+      "radiation": {
+        "unit": "Bq/kg",
+        "measurement_date_basis": "結果判明日",
+        "samples": [
+          {
+            "taxon": "ナラタケ",
+            "cs134_nd_below": 4.62,
+            "cs137_nd_below": 4.88,
+            "total_nd_below": 9.5
+          },
+          {
+            "taxon": "ヌメリスギタケモドキ",
+            "cs134_nd_below": 4.49,
+            "cs137_nd_below": 4.34,
+            "total_nd_below": 8.9
+          },
+          {
+            "taxon": "コガネタケ",
+            "cs134_nd_below": 4,
+            "cs137_nd_below": 4.83,
+            "total_nd_below": 8.9
+          }
+        ],
+        "shipping_restriction": "県2026-11-12表の野生きのこ出荷制限区域に含まれない",
+        "collection_consumption": "個別の自粛条件・採取権は未確認",
+        "individual_safety_guaranteed": false
+      },
+      "edibility_review": "原表の和名。個体の可食性を保証しない。",
+      "sources": [
+        [
+          "山梨県 令和8年度検査結果一覧（11/12更新）",
+          "https://www.pref.yamanashi.jp/ringyo/fukyu/housyaseikennsakekka/r8tokuyourinsankensakekka.html"
+        ],
+        [
+          "大月市代表点（Geoshape）",
+          "https://geoshape.ex.nii.ac.jp/city/resource/19206A1968.html"
+        ]
+      ]
+    },
+    {
+      "id": "sekikawa_nameko_lab_20261112",
+      "name": "関川村・ナメコ検査【村域】",
+      "pref": "新潟県 岩船郡関川村",
+      "lat": 38.089412,
+      "lng": 139.564957,
+      "status": "blue",
+      "statusLabel": "検査記録のみ／採取権未確認",
+      "precision": "関川村役場の代表点。採取位置ではない。",
+      "score": 39,
+      "fungi": [
+        "ナメコ"
+      ],
+      "tags": [
+        "mountain",
+        "occurrence"
+      ],
+      "months": [
+        11
+      ],
+      "fee": "採取券・料金・一般許可は未確認。",
+      "legal": "土地所有・採取権・区域・量・同行条件未確認。出荷自粛等の個別適用は別途確認を要する。",
+      "note": "新潟県2026-11-12検査：放射性セシウム合計不検出（5.7 Bq/kg未満）。採取年月日、植生、標高、発生木、標本番号、遺伝子同定は不明。11月は検査月で発生期を示さない。検出限界未満はゼロではなく、地域の安全や採取権を保証しない。",
+      "record_dates": [
+        "2026-11-12"
+      ],
+      "record_date_basis": "検査日・ページ更新日。採取日不明。確認2026-12-03。",
+      "coordinate_role": "village_office_representative_not_sampling_site",
+      "record_kind": "行政検査",
+      "habitat": {
+        "altitude_m": null,
+        "vegetation": null
+      },
+      "radiation": {
+        "unit": "Bq/kg",
+        "cs134_nd_below": 2.5,
+        "cs137_nd_below": 3.2,
+        "total_nd_below": 5.7,
+        "shipping_advisory": "個別適用未確認",
+        "individual_safety_guaranteed": false
+      },
+      "edibility_review": "原表の和名。現物の食用同定に用いない。",
+      "sources": [
+        [
+          "新潟県 令和8年度野生きのこ検査結果（11/12更新）",
+          "https://www.pref.niigata.lg.jp/sec/syokuhin/0846968.html"
+        ],
+        [
+          "林野庁 新潟県出荷制限等",
+          "https://www.rinya.maff.go.jp/j/tokuyou/kinoko/qa/seigenniigata.html"
+        ],
+        [
+          "関川村代表点（Geoshape）",
+          "https://geoshape.ex.nii.ac.jp/city/resource/15581A1968.html"
+        ]
+      ]
+    }
+  ]
+}
