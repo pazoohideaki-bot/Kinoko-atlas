@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-10",
+  "places": [
+    {
+      "id": "tokyo_shirokanedai_ins_vouchers_1972_2018",
+      "name": "白金台・附属自然教育園【研究標本・採取禁止】",
+      "pref": "東京都 港区",
+      "lat": 35.6385281,
+      "lng": 139.7195883,
+      "status": "red",
+      "statusLabel": "採取禁止／研究標本記録",
+      "precision": "MapFan掲載の施設代表点。標本ごとの発生木・採集位置は公表リストにない。",
+      "score": 65,
+      "fungi": [
+        "シイタケ",
+        "ヒラタケ",
+        "エノキタケ",
+        "キクラゲ",
+        "アラゲキクラゲ",
+        "アンズタケ",
+        "ナラタケ属（種未確定）"
+      ],
+      "tags": [
+        "urban",
+        "occurrence"
+      ],
+      "months": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "months_basis": "選択した標本の実採集月。年間の発生期を示すものではない。",
+      "fee": "一般入園と採取権は別。一般採取用の券・許可・持帰り制度なし。",
+      "legal": "国立科学博物館附属自然教育園の公式利用規則では動植物の採集及び柵内への立入を禁止。研究調査は一般来園者の採取許可ではない。観察のみ、採取・持帰りはしない。",
+      "note": "保坂健太郎（2019）自然教育園報告51号235–242頁。273標本（2016～18年の新規122標本を含む）。シイタケ2016-10-18/2018-03-21、ヒラタケ1995-06-18、エノキタケ1991-10-31、キクラゲ1972-08-27、アラゲキクラゲ2017–18年の5標本、アンズタケ1995-07-02、ナラタケ属3標本（種未確定）。学名は論文記載のまま、最新分類への置換はしない。主にシイ・タブの常緑広葉樹林で、園にはコナラ・ケヤキ・ミズキ等もある。個別基質・標高は未公表。調査範囲に一般立入禁止区域を含むため、正確な発生地点の推定や採取案内には使わない。毒菌ドクツルタケ等も同園で記録。",
+      "record_dates": [
+        "1972-08-27",
+        "1991-10-31",
+        "1995-06-18",
+        "1995-07-02",
+        "1999-11-05",
+        "2016-10-18",
+        "2016-11-15",
+        "2017-06-01",
+        "2017-07-01",
+        "2018-03-21",
+        "2018-04-24",
+        "2018-08-29"
+      ],
+      "record_date_basis": "標本採集日。論文公表2019年、月日未確認。確認2026-12-10。",
+      "record_kind": "研究論文の標本記録",
+      "coordinate_role": "facility_representative_not_specimen_location",
+      "edibility_review": "和名・学名・写真は現物の食用同定ではない。類似毒菌や分類再検討に注意。ナラタケ属は種未確定。採集・摂取しない。",
+      "habitat": {
+        "trees_reported": [
+          "シイ",
+          "タブ",
+          "コナラ",
+          "ケヤキ",
+          "ミズキ",
+          "カシ類"
+        ],
+        "individual_substrate_confirmed": false,
+        "altitude_m": null
+      },
+      "observations": [
+        {
+          "taxon_as_reported": "シイタケ",
+          "scientific_name_as_reported": "Lentinula edodes",
+          "specimens": [
+            [
+              "2016-10-18",
+              "TNS-F-77633"
+            ],
+            [
+              "2018-03-21",
+              "TNS-F-79503"
+            ]
+          ]
+        },
+        {
+          "taxon_as_reported": "ヒラタケ",
+          "scientific_name_as_reported": "Pleurotus ostreatus",
+          "specimens": [
+            [
+              "1995-06-18",
+              "TNS-F-237434"
+            ]
+          ]
+        },
+        {
+          "taxon_as_reported": "エノキタケ",
+          "scientific_name_as_reported": "Flammulina velutipes",
+          "specimens": [
+            [
+              "1991-10-31",
+              "TNS-F-7645"
+            ]
+          ]
+        },
+        {
+          "taxon_as_reported": "キクラゲ",
+          "scientific_name_as_reported": "Auricularia auricula-judae",
+          "specimens": [
+            [
+              "1972-08-27",
+              "TNS-F-51306"
+            ]
+          ]
+        },
+        {
+          "taxon_as_reported": "アラゲキクラゲ",
+          "scientific_name_as_reported": "Auricularia polytricha",
+          "specimens": [
+            [
+              "2017-07-01",
+              "TNS-F-78763"
+            ],
+            [
+              "2018-03-21",
+              "TNS-F-79502"
+            ],
+            [
+              "2018-04-24",
+              "TNS-F-79504"
+            ],
+            [
+              "2018-08-29",
+              "TNS-F-79542"
+            ],
+            [
+              "2017-06-01",
+              "TNS-F-80388"
+            ]
+          ]
+        },
+        {
+          "taxon_as_reported": "アンズタケ",
+          "scientific_name_as_reported": "Cantharellus cibarius",
+          "specimens": [
+            [
+              "1995-07-02",
+              "TNS-F-180232"
+            ]
+          ]
+        },
+        {
+          "taxon_as_reported": "ナラタケ属（種未確定）",
+          "scientific_name_as_reported": "Armillaria sp.",
+          "specimens": [
+            [
+              "1999-11-05",
+              "TNS-F-23"
+            ],
+            [
+              "2016-11-15",
+              "TNS-F-78255"
+            ],
+            [
+              "2018-04-24",
+              "TNS-F-79509"
+            ]
+          ]
+        }
+      ],
+      "identification": {
+        "voucher_repository": "国立科学博物館 TNS",
+        "study_method": "2016–18年調査ではITS領域の増幅・シーケンスを実施したと記載。旧標本を含む各選択標本のDNA同定成否は未確認。",
+        "individual_dna_identification_confirmed": false
+      },
+      "radiation": {
+        "specimen_test_results": "未確認",
+        "individual_safety_guaranteed": false
+      },
+      "sources": [
+        [
+          "保坂健太郎（2019）自然教育園の担子菌類相 235–242頁",
+          "https://www.kahaku.go.jp/albums/abm.php?d=4965&f=abm00004351.pdf&n=ns-r-51_21_p235-242.pdf"
+        ],
+        [
+          "自然教育園・園内の諸注意",
+          "https://ins.kahaku.go.jp/riyou/rules.html"
+        ],
+        [
+          "国立科学博物館・施設概要と植生",
+          "https://www.kahaku.go.jp/kenkyu/shisetsu/huzoku.html"
+        ],
+        [
+          "施設代表座標（MapFan）",
+          "https://mapfan.com/spots/S434%2CJ%2CUAKF0"
+        ]
+      ]
+    },
+    {
+      "id": "tokyo_meijijingu_pleurotus_djamor_20120724",
+      "name": "明治神宮・トキイロヒラタケ標本【採取禁止】",
+      "pref": "東京都 渋谷区",
+      "lat": 35.68005,
+      "lng": 139.6982,
+      "status": "red",
+      "statusLabel": "採取禁止／研究標本記録",
+      "precision": "奈良文化財研究所文化財総覧WebGISの明治神宮宝物殿（東西橋廊）の代表座標。採集された池や発生木の位置ではない。",
+      "score": 60,
+      "fungi": [
+        "トキイロヒラタケ"
+      ],
+      "tags": [
+        "urban",
+        "occurrence"
+      ],
+      "months": [
+        7
+      ],
+      "months_basis": "標本採集月のみ。発生期全体は未確認。",
+      "fee": "参拝・御苑入苑と採取許可は別。一般採取用の券・申請制度は未確認。",
+      "legal": "明治神宮公式案内では林内立入及び境内の自然物採取を禁止。研究標本の採集は一般参拝者の許可ではない。採取・持帰り不可。",
+      "note": "国立科学博物館標本TNS-F-49623（Pleurotus djamor）。2012-07-24、渋谷区代々木神園町の明治神宮境内で採集。標本DBの詳細地名は池近くまでだが、具体的な池・発生木・緯度経度・標高・DNA同定の情報は空欄。境内は献木による森林で、造林時にはクス・シイ・カシ類等が配置された（日本交通公社資料）。個体の基質・採集時の周辺樹種は未確認。現在の発生を保証しない。",
+      "record_dates": [
+        "2012-07-24"
+      ],
+      "record_date_basis": "標本採集日。DB掲載日は未確認。確認2026-12-10。",
+      "record_kind": "博物館標本データベース",
+      "coordinate_role": "heritage_building_representative_not_specimen_location",
+      "edibility_review": "種名は登録標本の同定情報であり現物の食用安全を保証しない。採取・摂取しない。",
+      "habitat": {
+        "historical_planting": [
+          "クス",
+          "シイ",
+          "カシ類"
+        ],
+        "individual_substrate_confirmed": false,
+        "altitude_m": null
+      },
+      "observations": [
+        {
+          "taxon_as_reported": "トキイロヒラタケ",
+          "scientific_name_as_reported": "Pleurotus djamor",
+          "specimens": [
+            [
+              "2012-07-24",
+              "TNS-F-49623"
+            ]
+          ],
+          "locality_precision": "境内（池近くとの標本記載、池は特定されない）"
+        }
+      ],
+      "identification": {
+        "voucher_repository": "国立科学博物館 TNS",
+        "individual_dna_identification_confirmed": false
+      },
+      "radiation": {
+        "specimen_test_results": "未確認",
+        "individual_safety_guaranteed": false
+      },
+      "sources": [
+        [
+          "国立科学博物館 標本TNS-F-49623",
+          "https://db.kahaku.go.jp/webmuseum/col_b2_01/49623"
+        ],
+        [
+          "明治神宮・参拝者への注意事項",
+          "https://www.meijijingu.or.jp/sanpai/2.php"
+        ],
+        [
+          "明治神宮・境内地図と禁止事項",
+          "https://www.meijijingu.or.jp/guide/"
+        ],
+        [
+          "日本交通公社・全国観光資源台帳（造林時の植生）",
+          "https://tabi.jtb.or.jp/res/130085-"
+        ],
+        [
+          "文化財総覧WebGIS・宝物殿代表座標",
+          "https://heritagemap.nabunken.go.jp/statistic/98005244-%E6%98%8E%E6%B2%BB%E7%A5%9E%E5%AE%AE%E5%AE%9D%E7%89%A9%E6%AE%BF.html"
+        ]
+      ]
+    }
+  ]
+}
