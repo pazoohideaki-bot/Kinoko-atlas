@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-17",
+  "places": [
+    {
+      "id": "niigata_yuzawa_mitsumata_nameko_lab_20261211",
+      "name": "湯沢町三俣・野生ナメコ検査／食用自粛継続【町域代表点】",
+      "pref": "新潟県 南魚沼郡湯沢町",
+      "lat": 36.934007,
+      "lng": 138.817424,
+      "status": "blue",
+      "statusLabel": "発生・検査記録のみ／採取権未確認",
+      "precision": "県資料の採取地域は湯沢町三俣まで。ピンは湯沢町役場の代表点であり、三俣の採取場所ではない。",
+      "score": 48,
+      "fungi": [
+        "ナメコ"
+      ],
+      "tags": [
+        "mountain",
+        "regional_record",
+        "radiation"
+      ],
+      "months": [
+        12
+      ],
+      "months_basis": "検査月のみ。採取日・発生期全体・採集適期を示さない。",
+      "fee": "採取の料金・申請・区域・量・同行条件は未確認",
+      "legal": "採取地の所有者・管理者の承諾、入山・採取規制は未確認。県は野生ナラタケを除く湯沢町産野生きのこの出荷および食用自粛を継続（2026-12-11）。ナメコの採取・摂取は案内しない。県の出荷自粛は国の出荷制限と区別。2019-07-05に野生ナラタケのみ出荷・食用自粛解除。解除は採取権を与えない。",
+      "note": "2026-12-11検査・公表。野生ナメコ1検体、Cs134 <2.3 Bq/kg、Cs137 12.9、県公表合計13 Bq/kg。検査のための採取であり市販品ではない。採取日は不明。基準値以下の一検体で自粛解除・地域の安全は判断しない。植生、標高、個別発生木、標本番号、DNA同定は未確認。2026-12-17確認。",
+      "record_dates": [
+        "2026-12-11"
+      ],
+      "record_date_basis": "検査日・公表日。採取日不明。",
+      "record_kind": "行政の野生きのこ検査記録",
+      "coordinate_role": "municipal_office_representative_not_collection_site",
+      "edibility_review": "行政資料の和名のみ。個体の食用同定ではない。食用自粛対象であり摂取を勧めない。",
+      "habitat": {
+        "vegetation": "未確認",
+        "altitude_m": null
+      },
+      "radiation": {
+        "authority": "新潟県",
+        "source_updated_at": "2026-12-11",
+        "shipping_advisory": true,
+        "consumption_advisory": true,
+        "collection_advisory": "県資料に採取自粛の明記なし",
+        "national_shipping_restriction": "当該県資料では県の出荷自粛要請。国の制限とは別",
+        "exception": "野生ナラタケのみ2019-07-05出荷・食用自粛解除",
+        "individual_safety_guaranteed": false,
+        "specimens": [
+          {
+            "species": "ナメコ",
+            "collected_at": null,
+            "tested_at": "2026-12-11",
+            "cs134": "<2.3",
+            "cs137": 12.9,
+            "total_bq_kg": 13
+          }
+        ]
+      },
+      "sources": [
+        [
+          "新潟県・2026年12月11日検査結果",
+          "https://www.pref.niigata.lg.jp/sec/syokuhin/0874257.html"
+        ],
+        [
+          "新潟県・野生きのこの検査結果および自粛要請",
+          "https://www.pref.niigata.lg.jp/site/opendata/1349042477537.html"
+        ],
+        [
+          "新潟県・2019年7月5日ナラタケのみ自粛解除",
+          "https://www.pref.niigata.lg.jp/sec/syokuhin/1356922033462.html"
+        ],
+        [
+          "湯沢町・役場所在地（代表点）",
+          "https://www.town.yuzawa.lg.jp/kurashinojoho/shisetsuannai/2913.html"
+        ],
+        [
+          "役場座標の根拠（二次資料）",
+          "https://ton2net.com/municipal_office_all/"
+        ]
+      ]
+    }
+  ]
+}
