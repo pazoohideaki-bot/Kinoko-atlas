@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-31",
+  "places": [
+    {
+      "id": "fuji_narusawa_jukaidai_okuniwa_survey_20250913_14",
+      "name": "鳴沢村恩賜林・樹海台／奥庭【2025年観察会・採取自粛】",
+      "pref": "山梨県 南都留郡鳴沢村",
+      "lat": 35.482,
+      "lng": 138.707,
+      "status": "blue",
+      "statusLabel": "発生記録のみ／採取権未確認・採取摂取自粛",
+      "precision": "既存の鳴沢村域代表点を再使用。樹海台・奥庭の発生地点、入口、採取座標ではない。",
+      "score": 60,
+      "fungi": [
+        "アラゲキクラゲ",
+        "ウスヒラタケ",
+        "チチタケ",
+        "アンズタケ",
+        "ショウゲンジ",
+        "シロヌメリイグチ",
+        "ハナイグチ",
+        "マツタケ"
+      ],
+      "tags": [
+        "fuji",
+        "mountain",
+        "occurrence"
+      ],
+      "months": [
+        9
+      ],
+      "months_basis": "観察された9月のみ。種ごとの発生期全体ではない。",
+      "fee": "一般の採取券・料金・量・同行条件は未確認。観察会の特別許可は一般客の持帰り権ではない。",
+      "legal": "主催者は学習・研究目的の特別許可を受け、原則として同定後に現地に戻したと報告。報告時点ではきのこ採取鑑札の発行なし。組合の一般入山鑑札案内を採取許可と解釈しない。山梨県は鳴沢村の野生きのこの採取・出荷・摂取自粛を要請し、2026-11-12更新の県表にも出荷制限を明記。採取・摂取目的の案内ではない。",
+      "note": "兵庫きのこ研究会の2025年9月13日（樹海台周辺）・14日（奥庭周辺）の観察会暫定リストから対象8種を抽出。学名は資料表記の二名法を保持。標本番号・DNA同定・個体の発生木・標高は未確認。主催報告は樹海台の火山性地表と倒木を記載。奥庭は村公式観光案内に標高約2200m、コメツガ・カラマツの植生が記載されるが、個別種の発生標高・宿主ではない。ドクツルタケ等の毒菌も同リストにある。",
+      "record_dates": [
+        "2025-09-13",
+        "2025-09-14"
+      ],
+      "record_date_basis": "実観察日。報告・暫定リストの掲載年月日は明示なし（ファイルパスのみから確定しない）。資料確認2026-12-31。",
+      "record_kind": "主催研究会の観察記録・暫定種リスト（未査読）",
+      "coordinate_role": "municipality_representative_not_collection_site",
+      "observations": [
+        {
+          "observed_on": "2025-09-13",
+          "location": "樹海台周辺",
+          "taxon_as_reported": "アラゲキクラゲ",
+          "scientific_name_as_reported": "Auricularia nigricans",
+          "voucher_number": null,
+          "dna_identification_confirmed": false,
+          "individual_substrate_confirmed": false
+        },
+        {
+          "observed_on": "2025-09-13",
+          "location": "樹海台周辺",
+          "taxon_as_reported": "ウスヒラタケ",
+          "scientific_name_as_reported": "Pleurotus pulmonarius",
+          "voucher_number": null,
+          "dna_identification_confirmed": false,
+          "individual_substrate_confirmed": false
+        },
+        {
+          "observed_on": "2025-09-13",
+          "location": "樹海台周辺",
+          "taxon_as_reported": "チチタケ",
+          "scientific_name_as_reported": "Lactifluus volemus",
+          "voucher_number": null,
+          "dna_identification_confirmed": false,
+          "individual_substrate_confirmed": false
+        },
+        {
+          "observed_on": "2025-09-14",
+          "location": "奥庭周辺",
+          "taxon_as_reported": "アンズタケ",
+          "scientific_name_as_reported": "Cantharellus anzutake",
+          "voucher_number": null,
+          "dna_identification_confirmed": false,
+          "individual_substrate_confirmed": false
+        },
+        {
+          "observed_on": "2025-09-14",
+          "location": "奥庭周辺",
+          "taxon_as_reported": "ショウゲンジ",
+          "scientific_name_as_reported": "Cortinarius caperatus",
+          "voucher_number": null,
+          "dna_identification_confirmed": false,
+          "individual_substrate_confirmed": false
+        },
+        {
+          "observed_on": "2025-09-14",
+          "location": "奥庭周辺",
+          "taxon_as_reported": "シロヌメリイグチ",
+          "scientific_name_as_reported": "Suillus viscidus",
+          "voucher_number": null,
+          "dna_identification_confirmed": false,
+          "individual_substrate_confirmed": false
+        },
+        {
+          "observed_on": "2025-09-14",
+          "location": "奥庭周辺",
+          "taxon_as_reported": "ハナイグチ",
+          "scientific_name_as_reported": "Suillus grevillei",
+          "voucher_number": null,
+          "dna_identification_confirmed": false,
+          "individual_substrate_confirmed": false
+        },
+        {
+          "observed_on": "2025-09-14",
+          "location": "奥庭周辺",
+          "taxon_as_reported": "マツタケ",
+          "scientific_name_as_reported": "Tricholoma matsutake",
+          "voucher_number": null,
+          "dna_identification_confirmed": false,
+          "individual_substrate_confirmed": false
+        }
+      ],
+      "habitat": {
+        "jukaidai": {
+          "environment": "火山性地表・倒木（主催報告）",
+          "altitude_m": null
+        },
+        "okuniwa": {
+          "trees_reported": [
+            "コメツガ",
+            "カラマツ"
+          ],
+          "area_altitude_approx_m": 2200,
+          "altitude_basis": "村公式観光案内の区域標高。個体の標高ではない。"
+        },
+        "individual_host_confirmed": false
+      },
+      "identification": {
+        "status": "主催者による暫定リスト",
+        "voucher_numbers_confirmed": false,
+        "dna_identification_confirmed": false
+      },
+      "edibility_review": "記録種の名称は採取個体の食用同定ではない。毒菌との混同、地域の放射性物質に注意。採取・摂取しない。",
+      "radiation": {
+        "authority": "山梨県",
+        "advisory_source_date": "2025-10-28",
+        "shipping_restriction_source_updated_at": "2026-11-12",
+        "checked_at": "2026-12-31",
+        "shipping_restriction": true,
+        "collection_and_consumption_advisory": true,
+        "specimen_test_results": "観察個体の検査未確認",
+        "individual_safety_guaranteed": false
+      },
+      "sources": [
+        [
+          "兵庫きのこ研究会・きのこ合宿2025年 富士山",
+          "https://hyogo-kinoko.jp/%E3%81%8D%E3%81%AE%E3%81%93%E5%90%88%E5%AE%BF2025%E5%B9%B4-%E5%AF%8C%E5%A3%AB%E5%B1%B1/"
+        ],
+        [
+          "同会・日別暫定採取リスト PDF全3頁",
+          "https://hyogo-kinoko.jp/wp/wp-content/uploads/2025/09/%E6%8E%A1%E5%8F%96%E3%83%AA%E3%82%B9%E3%83%8820250913_14_2.pdf"
+        ],
+        [
+          "鳴沢村公式観光・奥庭の植生と標高",
+          "https://www.narusawa-kanko.jp/fujisan.html"
+        ],
+        [
+          "恩賜県有財産保護組合・入山鑑札案内",
+          "https://onshirin223.jp/entry/"
+        ],
+        [
+          "山梨県・採取出荷摂取自粛",
+          "https://www.pref.yamanashi.jp/release/ringyo/0710/houshaseibusshitukensa.html"
+        ],
+        [
+          "山梨県・令和8年度検査と出荷制限",
+          "https://www.pref.yamanashi.jp/ringyo/fukyu/housyaseikennsakekka/r8tokuyourinsankensakekka.html"
+        ]
+      ]
+    }
+  ]
+}
